@@ -108,3 +108,4 @@ figure.wide{grid-column:1/-1}
 .req{margin:12px 0 0;color:var(--muted);font-size:14px}
 
 figure img{aspect-ratio:16/10;object-fit:cover;object-position:top}
+.links a.cur,.links .dd-btn.cur{color:#6fb6ff}

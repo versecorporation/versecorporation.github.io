@@ -5,14 +5,14 @@ ar:{
 "hero.tag":"برمجيات مبتكرة. أثر حقيقي على أعمالك.","hero.sub":"نمكّن الشركات الحديثة بحلول موثوقة وسهلة الاستخدام للمبيعات والحسابات وغيرها.","hero.cta":"اكتشف VSM",
 "apps.title":"تطبيقاتنا","apps.lead":"نظام متكامل للمبيعات والحسابات للمحلات وأعمال التجزئة.","apps.f1":"إدارة مبيعات سريعة وسهلة","apps.f2":"تحكم ذكي في المخزون","apps.f3":"حسابات دقيقة","apps.f4":"تقارير قوية","apps.more":"اعرف المزيد",
 "f.sales":"المبيعات","f.sales.d":"أدر مبيعاتك بسهولة","f.inv":"المخزون","f.inv.d":"تابع بضاعتك","f.acc":"الحسابات","f.acc.d":"حافظ على تنظيم أموالك","f.rep":"التقارير","f.rep.d":"احصل على رؤية واضحة لأعمالك",
-"about.title":"من نحن","about.text":"شركة Verse Corporation شركة برمجيات تبني أدوات عملية للأعمال، منها Verse Sales Manager (VSM) لإدارة المبيعات والفواتير والعملاء والمخزون والخزينة ببساطة ودقة.","about.founder.k":"مؤسس البرنامج ومطوّره","about.founder":"كيرلس رفعت",
+"about.title":"من نحن","about.text":"شركة Verse Corporation شركة برمجيات تبني أدوات عملية للأعمال، منها Verse Sales Manager (VSM) لإدارة المبيعات والفواتير والعملاء والمخزون والخزينة ببساطة ودقة.",
 "contact.title":"تواصل معنا","contact.text":"للاستفسار أو الدعم أو للحصول على مفتاح التفعيل، راسلنا.","contact.email":"البريد الإلكتروني: قريباً",
 "back":"رجوع","vsm.tag":"نظام متكامل للمبيعات والحسابات للمحلات وأعمال التجزئة.","vsm.sub":"برنامج لسطح المكتب على ويندوز. يعمل بدون إنترنت. بياناتك تبقى على جهازك.","vsm.dl":"تحميل VSM","vsm.req":"يتطلب ويندوز 10 (64 بت) أو أحدث",
 "vsm.shots":"لقطات من البرنامج","s.dash":"الرئيسية: فواتير اليوم والإجمالي وتنبيهات المخزون في نظرة واحدة.","s.sales":"فاتورة بيع جديدة: امسح الباركود أو ابحث ثم ادفع نقداً أو آجلاً.","s.stock":"المخزون: الأرصدة مع شارات نفاد الكمية وانخفاضها.","s.inv":"الفواتير: ابحث في الفواتير السابقة وسجّل المرتجعات.","s.prod":"الأصناف: قائمة منتجاتك بالأسعار والضريبة ورصيد المخزون.","s.set":"إعدادات الفاتورة: أضف بيانات شركتك وشعارها، واختر القالب واللون، وشاهد معاينة الفاتورة المطبوعة.",
-"vsm.what":"ماذا يفعل البرنامج","vsm.desc":"يساعد VSM المحل في إدارة يومه: بيع سريع بقراءة الباركود، وطباعة فواتير احترافية على A4 أو الورق الحراري، ومتابعة حسابات العملاء، وإدارة المخزون مع تنبيهات الانخفاض، وتسجيل الوارد والمنصرف النقدي، وتقارير الربح والخزينة. بالعربية والإنجليزية، وبوضع فاتح وداكن.",
+"vsm.what":"ماذا يفعل البرنامج","vsm.desc":"يساعد VSM المحل في إدارة يومه: بيع سريع بقراءة الباركود، وطباعة فواتير احترافية على A4 أو الورق الحراري، ومتابعة حسابات العملاء، وإدارة المخزون مع تنبيهات الانخفاض، وتسجيل الوارد والمنصرف النقدي، وتقارير الربح والخزينة. بالعربية والإنجليزية، وبوضع فاتح وداكن.","vsm.ed":"يتوفر VSM حاليًا في ثلاث نسخ: نسخة المحلات، ونسخة مساحات العمل، ونسخة المطاعم. وستتوفر نسخ أخرى قريبًا.",
 "vsm.how":"كيف يعمل","h1.t":"التثبيت","h1.d":"حمّل المثبّت وشغّله على ويندوز. لا تحتاج إنترنت للاستخدام.","h2.t":"الإعداد","h2.d":"أدخل بيانات شركتك وأضف أصنافك واختر قالب الفاتورة وألوانها.","h3.t":"البيع","h3.d":"امسح وبع واطبع الفاتورة. يتحدّث المخزون والعملاء والخزينة تلقائياً.","h4.t":"النسخ الاحتياطي","h4.d":"احفظ نسخة احتياطية من الإعدادات واستعدها في أي وقت.",
 "vsm.pol":"التجربة المجانية والشراء والسياسات","p1.t":"تجربة مجانية 30 يوماً","p1.d":"ثبّت البرنامج واستخدم كل المزايا مجاناً لمدة 30 يوماً دون حساب.","p2.t":"الترخيص مدى الحياة","p2.d":"لمواصلة الاستخدام بعد التجربة، احصل على ترخيص مدى الحياة: افتح «لديك كود تفعيل مدى الحياة؟» في البرنامج، وأرسل لنا كود التحقق الظاهر، ونرسل لك مفتاح التفعيل. المفتاح يعمل على جهازك فقط.","p3.t":"إلغاء خلال 14 يوماً","p3.d":"يمكنك الإلغاء خلال 14 يوماً من التفعيل من الإعدادات. الإلغاء يحذف بياناتك والبرنامج من الجهاز.","p4.t":"بياناتك","p4.d":"تُخزَّن بياناتك مشفّرة على جهازك. استخدم النسخ الاحتياطي من الإعدادات للاحتفاظ بنسخة.","vsm.note":"VSM إصدار مبكر. يرجى أخذ نسخة احتياطية بانتظام وإرسال ملاحظاتك لنا.",
-"dl.title":"تحميل VSM","dl.sub":"النسخة التجريبية المجانية لمدة 30 يوماً، لويندوز 10 أو أحدث.","dl.btn":"تحميل VSM (تجربة مجانية 30 يوماً)","win.t":"هل أعجبك البرنامج؟","win.d":"إذا أعجبك VSM، تواصل مع المطوّر على البريد أدناه واطلب كود التفعيل لشراء الترخيص مدى الحياة.","win.ok":"تواصل معنا","dl.note":"إصدار مبكر. يعمل على ويندوز 10 أو أحدث فقط.",
+"dl.title":"تحميل VSM V0.06","dl.sub":"النسخة التجريبية المجانية لمدة 30 يوماً، لويندوز 10 أو أحدث.","dl.btn":"تحميل VSM V0.06 (تجربة مجانية 30 يوماً)","win.t":"هل أعجبك البرنامج؟","win.d":"إذا أعجبك VSM، تواصل معنا على البريد أدناه واطلب كود التفعيل لشراء الترخيص مدى الحياة.","win.ok":"تواصل معنا","dl.note":"إصدار بيتا للمهتمين، النسخة V0.06. يعمل على ويندوز 10 أو أحدث فقط.",
 "foot.copy":"Verse Corporation © 2026. جميع الحقوق محفوظة."}
 };
 document.querySelectorAll("[data-i18n]").forEach(e=>T.en[e.dataset.i18n]=e.innerHTML);
@@ -22,11 +22,12 @@ function lang(l){const d=T[l];document.documentElement.lang=l;document.documentE
  document.querySelectorAll("[data-i18n]").forEach(e=>{const v=d[e.dataset.i18n];if(v!=null)e.innerHTML=v});
  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang==l));localStorage.setItem("lang",l)}
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>lang(b.dataset.lang));
-function route(){const h=location.hash;const v=h.startsWith("#/vsm")?"vsm":h.startsWith("#/download")?"download":"home";
- ["home","vsm","download"].forEach(id=>document.getElementById(id).hidden=id!=v);
- if(["#about","#contact","#apps"].includes(h)){const home=v=="home";if(!home){document.getElementById("home").hidden=false;["vsm","download"].forEach(id=>document.getElementById(id).hidden=true)}document.querySelector(h).scrollIntoView()}
- else if(h=="#policies"){document.getElementById("vsm").hidden=false;document.getElementById("download").hidden=true;document.getElementById("home").hidden=true}
- else window.scrollTo(0,0)}
+const PAGES=["home","products","vsm","download","about","contact"];
+function route(){const h=location.hash;let v="home";
+ if(h.startsWith("#/vsm")||h=="#policies")v="vsm";else if(h.startsWith("#/download"))v="download";else if(h.startsWith("#/products"))v="products";else if(h.startsWith("#/about"))v="about";else if(h.startsWith("#/contact"))v="contact";
+ PAGES.forEach(id=>document.getElementById(id).hidden=id!=v);
+ document.querySelectorAll(".links>a,.links .dd-btn").forEach(x=>x.classList.toggle("cur",x.getAttribute("href")=="#/"+v));
+ if(h=="#policies")document.getElementById("policies").scrollIntoView();else window.scrollTo(0,0)}
 addEventListener("hashchange",route);route();
 lang(localStorage.getItem("lang")||"en");
 
