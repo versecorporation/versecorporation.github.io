@@ -111,3 +111,4 @@ figure img{aspect-ratio:16/10;object-fit:cover;object-position:top}
 .links a.cur,.links .dd-btn.cur{color:#6fb6ff}
 
 .mail a{color:inherit;text-decoration:underline}
+body{display:flex;flex-direction:column;min-height:100vh}.foot{margin-top:auto}
