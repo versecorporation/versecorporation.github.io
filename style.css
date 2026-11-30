@@ -109,3 +109,5 @@ figure.wide{grid-column:1/-1}
 
 figure img{aspect-ratio:16/10;object-fit:cover;object-position:top}
 .links a.cur,.links .dd-btn.cur{color:#6fb6ff}
+
+.mail a{color:inherit;text-decoration:underline}
