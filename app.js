@@ -23,11 +23,28 @@ function lang(l){const d=T[l];document.documentElement.lang=l;document.documentE
  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.dataset.lang==l));localStorage.setItem("lang",l)}
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>lang(b.dataset.lang));
 const PAGES=["home","products","vsm","download","about","contact"];
+let currentPage="home",trackedPage=null;
+function trackPage(p){
+ if(trackedPage===p||!(window.umami&&window.umami.track))return;
+ trackedPage=p;
+ try{window.umami.track(props=>({...props,url:"/"+p,title:"Verse Corporation \u2014 "+p}))}catch(e){}
+}
 function route(){const h=location.hash;let v="home";
  if(h.startsWith("#/vsm")||h=="#policies")v="vsm";else if(h.startsWith("#/download"))v="download";else if(h.startsWith("#/products"))v="products";else if(h.startsWith("#/about"))v="about";else if(h.startsWith("#/contact"))v="contact";
+ currentPage=v;trackPage(v);
  PAGES.forEach(id=>document.getElementById(id).hidden=id!=v);
  document.querySelectorAll(".links>a,.links .dd-btn").forEach(x=>x.classList.toggle("cur",x.getAttribute("href")=="#/"+v));
  if(h=="#policies")document.getElementById("policies").scrollIntoView();else window.scrollTo(0,0)}
+addEventListener("load",()=>trackPage(currentPage));
+(function(){const b=document.getElementById("dlbtn");if(!b)return;
+ b.addEventListener("click",function(e){
+  const href=b.href;
+  if(!(window.umami&&window.umami.track))return;
+  e.preventDefault();
+  let went=false;const go=()=>{if(went)return;went=true;window.location.href=href;};
+  try{window.umami.track("download",{product:"VSM",version:"1.0",edition:"desktop-windows"})}catch(err){}
+  setTimeout(go,400);setTimeout(go,1500);
+ });})();
 addEventListener("hashchange",route);route();
 lang(localStorage.getItem("lang")||"en");
 
