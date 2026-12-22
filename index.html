@@ -6,145 +6,309 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Verse Corporation</title>
 <meta name="description" content="Verse Corporation builds reliable, easy-to-use business software, including Verse Sales Manager (VSM).">
+<meta name="theme-color" content="#081735">
 <link rel="icon" href="img/verse-icon.png">
+<link rel="preload" href="fonts/cairo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="8dd1f5d7-cdd9-4916-926d-159c66860f5f" data-auto-pageview="false" data-domains="versecorporation.github.io"></script>
 </head>
 <body>
-<div class="bg" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="none"><g fill="none" stroke="#1e90ff" stroke-width="1.4"><path class="c c1" d="M-100 700 C 300 500, 600 900, 1000 600 S 1400 300, 1600 400"/><path class="c c2" d="M-100 760 C 350 560, 650 940, 1050 650 S 1450 360, 1600 460"/><path class="c c3" d="M-100 820 C 400 620, 700 980, 1100 700 S 1500 420, 1600 520"/><path class="c c4" d="M-100 120 C 300 300, 700 -100, 1100 200 S 1400 100, 1600 60"/></g></svg><i class="orb o1"></i><i class="orb o2"></i></div>
-<header class="nav">
+<div class="bg" aria-hidden="true">
+  <svg class="curves" viewBox="0 0 1440 900" preserveAspectRatio="none"><g fill="none" stroke="#1e90ff" stroke-width="1.3"><path class="c c1" d="M-100 700 C 300 500, 600 900, 1000 600 S 1400 300, 1600 400"/><path class="c c2" d="M-100 760 C 350 560, 650 940, 1050 650 S 1450 360, 1600 460"/><path class="c c3" d="M-100 820 C 400 620, 700 980, 1100 700 S 1500 420, 1600 520"/><path class="c c4" d="M-100 120 C 300 300, 700 -100, 1100 200 S 1400 100, 1600 60"/></g></svg>
+  
+  <div class="grid-lines"></div>
+</div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
   <div class="wrap nav-in">
     <a href="#/" class="brand" aria-label="Verse Corporation"><img src="img/verse-logo.png" alt="Verse Corporation"></a>
     <nav class="links">
-      <div class="dd"><a class="dd-btn" href="#/products" data-i18n="nav.products">Products</a>
-        <div class="dd-menu"><a href="#/vsm" data-i18n="nav.vsm">Verse Sales Manager</a></div></div>
+      <a href="#/products" data-i18n="nav.products">Products</a>
+      <a href="#/vsm" data-i18n="nav.vsm">Verse Sales Manager</a>
       <a href="#/about" data-i18n="nav.about">About</a>
       <a href="#/contact" data-i18n="nav.contact">Contact</a>
     </nav>
-    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">العربية</button></div>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">العربية</button></div>
+      <a class="btn tiny hide-sm" href="#/download" data-i18n="nav.get">Get VSM</a>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
-<main id="home">
-  <section class="hero wrap">
-    <div class="hero-text">
-      <h1><span class="shine">Verse Corporation</span></h1>
-      <p class="tag" data-i18n="hero.tag">Innovative software. Real business impact.</p>
-      <p class="sub" data-i18n="hero.sub">Powering modern businesses with reliable, easy-to-use solutions for sales, accounting and more.</p>
-      <a class="btn" href="#/vsm" data-i18n="hero.cta">Discover VSM</a>
-    </div>
-    <div class="hero-mark" aria-hidden="true"><img class="hm-icon" src="img/verse-mark.svg" alt=""><img class="hm-word" src="img/verse-word.png" alt=""></div>
-  </section>
-</main>
+<div class="drawer" id="drawer">
+  <nav class="drawer-in">
+    <a href="#/products" data-i18n="nav.products">Products</a>
+    <a href="#/vsm" data-i18n="nav.vsm">Verse Sales Manager</a>
+    <a href="#/about" data-i18n="nav.about">About</a>
+    <a href="#/contact" data-i18n="nav.contact">Contact</a>
+    <a class="btn" href="#/download" data-i18n="nav.get">Get VSM</a>
+  </nav>
+</div>
 
-<main id="products" hidden>
-
-  <section class="wrap">
-    <h2 class="sec" data-i18n="apps.title">Our apps</h2>
-    <a class="app-card" href="#/vsm">
-      <div class="app-body">
-        <div class="app-name"><b>VSM</b><span class="bar"></span><span>Verse Sales Manager</span></div>
-        <p class="lead" data-i18n="apps.lead">A complete sales and accounting system for shops and retail businesses.</p>
-        <ul class="ticks">
-          <li data-i18n="apps.f1">Fast and easy sales management</li>
-          <li data-i18n="apps.f2">Smart inventory control</li>
-          <li data-i18n="apps.f3">Accurate accounting</li>
-          <li data-i18n="apps.f4">Powerful reports</li>
+<main id="home" class="page">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <span class="eyebrow reveal"><i></i>Verse Corporation</span>
+        <h1 class="reveal"><span class="shine" data-i18n="hero.h1a">Innovative software.</span><br><span class="grad" data-i18n="hero.h1b">Real business impact.</span></h1>
+        <p class="sub reveal" data-i18n="hero.sub">Powering modern businesses with reliable, easy-to-use solutions for sales, accounting and more.</p>
+        <div class="cta-row reveal">
+          <a class="btn" href="#/vsm" data-i18n="hero.cta">Discover VSM</a>
+          <a class="btn ghost" href="#/contact" data-i18n="hero.cta2">Talk to us</a>
+        </div>
+        <ul class="hero-facts reveal">
+          <li data-i18n="hf.1">Windows desktop</li>
+          <li data-i18n="hf.2">Works offline</li>
+          <li data-i18n="hf.3">Arabic &amp; English</li>
         </ul>
-        <span class="btn small" data-i18n="apps.more">Learn more</span>
       </div>
-      <div class="app-shot"><img src="img/dashboard.png" alt="VSM dashboard"></div>
-    </a>
-    <div class="feat">
-      <div><i class="ic" data-ic="sales"></i><b data-i18n="f.sales">Sales</b><span data-i18n="f.sales.d">Manage sales with ease</span></div>
-      <div><i class="ic" data-ic="inv"></i><b data-i18n="f.inv">Inventory</b><span data-i18n="f.inv.d">Track your stock</span></div>
-      <div><i class="ic" data-ic="acc"></i><b data-i18n="f.acc">Accounting</b><span data-i18n="f.acc.d">Keep your finances organized</span></div>
-      <div><i class="ic" data-ic="rep"></i><b data-i18n="f.rep">Reports</b><span data-i18n="f.rep.d">Get clear business insights</span></div>
+      <div class="hero-art reveal">
+        <figure class="shot hero-shot">
+          <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.dash">Dashboard</b></div>
+          <img src="img/dashboard.png" alt="Verse Sales Manager dashboard">
+        </figure>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#/products" aria-label="Scroll"><span></span></a>
+  </section>
+
+
+  <section class="mark-band">
+    <div class="wrap mark-in">
+      <div class="mark-wrap reveal"><img class="mark" src="img/verse-mark.svg" alt="Verse Corporation"></div>
+      <div class="mark-copy reveal">
+        <span class="kicker" data-i18n="mk.kicker">Verse Corporation</span>
+        <h2 data-i18n="mk.t">One company, one product built to be used every day.</h2>
+        <p data-i18n="mk.d">VSM is the product we build and support ourselves. Everything on this site comes from the program, the people who make it, and the shops that run on it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="marquee" aria-hidden="true">
+    <div class="track">
+      <span data-i18n="mf.1">30-day free trial</span><b></b>
+      <span data-i18n="mf.2">Lifetime license</span><b></b>
+      <span data-i18n="mf.3">Three editions</span><b></b>
+      <span data-i18n="mf.4">A4 &amp; thermal invoices</span><b></b>
+      <span data-i18n="mf.5">Barcode selling</span><b></b>
+      <span data-i18n="mf.6">Your data stays on your PC</span><b></b>
+      <span data-i18n="mf.1">30-day free trial</span><b></b>
+      <span data-i18n="mf.2">Lifetime license</span><b></b>
+      <span data-i18n="mf.3">Three editions</span><b></b>
+      <span data-i18n="mf.4">A4 &amp; thermal invoices</span><b></b>
+      <span data-i18n="mf.5">Barcode selling</span><b></b>
+      <span data-i18n="mf.6">Your data stays on your PC</span><b></b>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="apps.kicker">Our apps</span>
+        <h2 data-i18n="apps.title2">Software built for the way a shop really works</h2>
+      </div>
+      <a class="product reveal" href="#/vsm">
+        <div class="pc-copy">
+          <div class="app-name"><img src="img/vsm-logo.png" alt="VSM"><span class="bar"></span><span data-i18n="apps.name">Verse Sales Manager</span></div>
+          <p class="lead" data-i18n="apps.lead">A complete sales and accounting system for shops and retail businesses.</p>
+          <ul class="ticks">
+            <li data-i18n="apps.f1">Fast and easy sales management</li>
+            <li data-i18n="apps.f2">Smart inventory control</li>
+            <li data-i18n="apps.f3">Accurate accounting</li>
+            <li data-i18n="apps.f4">Powerful reports</li>
+          </ul>
+          <span class="more" data-i18n="apps.more">Learn more</span>
+        </div>
+        <div class="pc-shot">
+          <figure class="shot"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b>VSM</b></div><img src="img/dashboard.png" alt="VSM dashboard"></figure>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="gal.kicker">Inside VSM</span>
+        <h2 data-i18n="gal.title">Screens from the program</h2>
+        <p class="sec-sub" data-i18n="gal.sub">Real screenshots from the Windows version.</p>
+      </div>
+      <div class="gallery stagger">
+        <figure class="wide reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.dash">Dashboard</b></div><img src="img/dashboard.png" alt="VSM dashboard"><figcaption data-i18n="s.dash">Dashboard: today's invoices, total and stock alerts at a glance.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.stock">Inventory</b></div><img src="img/stock.png" alt="VSM inventory"><figcaption data-i18n="s.stock">Inventory: balances with out-of-stock and low-stock badges.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.inv">Invoices</b></div><img src="img/invoices.png" alt="VSM invoices"><figcaption data-i18n="s.inv">Invoices: search past invoices and record returns.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.prod">Items</b></div><img src="img/products.png" alt="VSM items"><figcaption data-i18n="s.prod">Items: your product list with prices, tax and stock balance.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.set">Invoice settings</b></div><img src="img/settings.png" alt="VSM settings"><figcaption data-i18n="s.set">Invoice settings: add your company details and logo, choose a template and a color, and preview the printed invoice.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="feat.kicker">What it covers</span>
+        <h2 data-i18n="feat.title">Everything the counter needs, in one window</h2>
+      </div>
+      <div class="feat stagger">
+        <div class="reveal"><i class="ic" data-ic="sales"></i><b data-i18n="f.sales">Sales</b><span data-i18n="f.sales.d">Manage sales with ease</span></div>
+        <div class="reveal"><i class="ic" data-ic="inv"></i><b data-i18n="f.inv">Inventory</b><span data-i18n="f.inv.d">Track your stock</span></div>
+        <div class="reveal"><i class="ic" data-ic="acc"></i><b data-i18n="f.acc">Accounting</b><span data-i18n="f.acc.d">Keep your finances organized</span></div>
+        <div class="reveal"><i class="ic" data-ic="rep"></i><b data-i18n="f.rep">Reports</b><span data-i18n="f.rep.d">Get clear business insights</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="vsm.how">How it works</span>
+        <h2 data-i18n="steps.title">From download to your first invoice</h2>
+      </div>
+      <ol class="steps stagger">
+        <li class="reveal"><b data-i18n="h1.t">Install</b><span data-i18n="h1.d">Download and run the installer on Windows. No internet is needed to use it.</span></li>
+        <li class="reveal"><b data-i18n="h2.t">Set up</b><span data-i18n="h2.d">Enter your company details, add your items, and choose your invoice template and colors.</span></li>
+        <li class="reveal"><b data-i18n="h3.t">Sell</b><span data-i18n="h3.d">Scan, sell, print the invoice. Stock, customers and cash update automatically.</span></li>
+        <li class="reveal"><b data-i18n="h4.t">Back up</b><span data-i18n="h4.d">Save a backup file from Settings and restore it any time.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 data-i18n="cta.title">Try VSM free for 30 days</h2>
+          <p data-i18n="cta.sub">Install it, use every feature, and decide later. No account needed.</p>
+        </div>
+        <div class="cta-btns">
+          <a class="btn" href="#/download" data-i18n="cta.btn">Download VSM</a>
+          <a class="btn ghost" href="#/vsm" data-i18n="cta.btn2">See what it does</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
-<main id="about" hidden>
+<main id="products" class="page" hidden>
+  <section class="page-head wrap">
+    <span class="kicker reveal" data-i18n="nav.products">Products</span>
+    <h1 class="reveal" data-i18n="prod.title">Our apps</h1>
+    <p class="sub reveal" data-i18n="prod.sub">Practical tools for business, made by Verse Corporation.</p>
+  </section>
 
-  <section class="wrap">
-    <h2 class="sec" data-i18n="about.title">About us</h2>
-    <div class="panel">
-      <p data-i18n="about.text">Verse Corporation is a software company that builds practical tools for business, including Verse Sales Manager (VSM) for managing sales, invoices, customers, inventory and cash simply and accurately.</p>
+  <section class="band">
+    <div class="wrap">
+      <a class="product reveal" href="#/vsm">
+        <div class="pc-copy">
+          <div class="app-name"><img src="img/vsm-logo.png" alt="VSM"><span class="bar"></span><span data-i18n="apps.name">Verse Sales Manager</span></div>
+          <p class="lead" data-i18n="apps.lead">A complete sales and accounting system for shops and retail businesses.</p>
+          <ul class="ticks">
+            <li data-i18n="apps.f1">Fast and easy sales management</li>
+            <li data-i18n="apps.f2">Smart inventory control</li>
+            <li data-i18n="apps.f3">Accurate accounting</li>
+            <li data-i18n="apps.f4">Powerful reports</li>
+          </ul>
+          <span class="more" data-i18n="apps.more">Learn more</span>
+        </div>
+        <div class="pc-shot">
+          <figure class="shot"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b>VSM</b></div><img src="img/dashboard.png" alt="VSM dashboard"></figure>
+        </div>
+      </a>
+
+      <div class="editions reveal">
+        <span class="kicker" data-i18n="prod.editions">Editions available</span>
+        <div class="chips">
+          <span data-i18n="ed.shop">Shop</span>
+          <span data-i18n="ed.workspace">Workspace</span>
+          <span data-i18n="ed.restaurant">Restaurant</span>
+        </div>
+      </div>
+
+      <div class="soon reveal">
+        <b data-i18n="prod.more.t">More is coming</b>
+        <p data-i18n="prod.more.d">New apps and new VSM editions are in the works. This page grows with them.</p>
+      </div>
     </div>
   </section>
 </main>
 
-<main id="contact" hidden>
+<main id="vsm" class="page" hidden>
+  <section class="page-head wrap vsm-head">
+    <div class="vsm-hero">
+      <div class="vsm-copy">
+        <a class="back reveal" href="#/products" data-i18n="back">Back</a>
+        <div class="vsm-logo-mark reveal"><img src="img/vsm-logo.png" alt="VSM"></div>
+        <h1 class="vsm-title reveal" data-i18n="apps.name">Verse Sales Manager</h1>
+        <p class="tag reveal" data-i18n="vsm.tag">A complete sales and accounting system for shops and retail businesses.</p>
+        <p class="sub reveal" data-i18n="vsm.sub">Desktop program for Windows. Works offline. Your data stays on your computer.</p>
+        <div class="cta-row reveal">
+          <a class="btn" id="dl" href="#/download" data-i18n="vsm.dl">Download VSM</a>
+          <a class="btn ghost" href="#/contact" data-i18n="hero.cta2">Talk to us</a>
+        </div>
+        <p class="req reveal" data-i18n="vsm.req">Needs Windows 10 64-bit or higher</p>
+      </div>
+      <figure class="shot vsm-hero-shot reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.sales">New sale</b></div><img src="img/sales.png" alt="VSM new sale"></figure>
+    </div>
+  </section>
 
-  <section class="wrap">
-    <h2 class="sec" data-i18n="contact.title">Contact</h2>
-    <div class="panel">
-      <p data-i18n="contact.text">For questions, support or to get your Activation Key, write to us.</p>
-      <p class="mail" dir="auto"><span data-i18n="contact.email">Email: <a href="mailto:versecorporation11@gmail.com">versecorporation11@gmail.com</a></span></p>
-      <p class="mail" dir="auto"><span data-i18n="contact.wa"><a href="https://wa.me/message/4TUPIL22CHEXF1" target="_blank" rel="noopener">WhatsApp</a></span></p>
-      <p class="mail" dir="auto"><span data-i18n="contact.fb"><a href="https://www.facebook.com/VerseCorporation" target="_blank" rel="noopener">Facebook</a></span></p>
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-i18n="gal.kicker">Inside VSM</span>
+        <h2 data-i18n="vsm.shots">Screenshots</h2>
+      </div>
+      <div class="gallery">
+        <figure class="wide reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.dash">Dashboard</b></div><img src="img/dashboard.png" alt="VSM dashboard"><figcaption data-i18n="s.dash">Dashboard: today's invoices, total and stock alerts at a glance.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.stock">Inventory</b></div><img src="img/stock.png" alt="VSM inventory"><figcaption data-i18n="s.stock">Inventory: balances with out-of-stock and low-stock badges.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.inv">Invoices</b></div><img src="img/invoices.png" alt="VSM invoices"><figcaption data-i18n="s.inv">Invoices: search past invoices and record returns.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.prod">Items</b></div><img src="img/products.png" alt="VSM items"><figcaption data-i18n="s.prod">Items: your product list with prices, tax and stock balance.</figcaption></figure>
+        <figure class="reveal"><div class="chrome"><span class="dots"><i></i><i></i><i></i></span><b data-i18n="c.set">Invoice settings</b></div><img src="img/settings.png" alt="VSM settings"><figcaption data-i18n="s.set">Invoice settings: add your company details and logo, choose a template and a color, and preview the printed invoice.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker" data-i18n="vsm.what">What it does</span><h2 data-i18n="vsm.what.h">The whole day of a shop, handled</h2></div>
+      <div class="panel reveal"><p data-i18n="vsm.desc">VSM helps a shop run its day: sell fast with barcode scanning, print professional invoices on A4 or thermal paper, follow customer accounts, manage stock with low-stock alerts, record cash in and out, and read profit and cash reports. Arabic and English, light and dark.</p><p data-i18n="vsm.ed">VSM currently comes in three editions: Shop (retail), Workspace and Restaurant. More editions are coming soon.</p></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker" data-i18n="vsm.how">How it works</span><h2 data-i18n="steps.title">From download to your first invoice</h2></div>
+      <ol class="steps">
+        <li class="reveal"><b data-i18n="h1.t">Install</b><span data-i18n="h1.d">Download and run the installer on Windows. No internet is needed to use it.</span></li>
+        <li class="reveal"><b data-i18n="h2.t">Set up</b><span data-i18n="h2.d">Enter your company details, add your items, and choose your invoice template and colors.</span></li>
+        <li class="reveal"><b data-i18n="h3.t">Sell</b><span data-i18n="h3.d">Scan, sell, print the invoice. Stock, customers and cash update automatically.</span></li>
+        <li class="reveal"><b data-i18n="h4.t">Back up</b><span data-i18n="h4.d">Save a backup file from Settings and restore it any time.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="policies">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="kicker" data-i18n="vsm.pol">Free trial, purchase and policies</span><h2 data-i18n="pol.title">Clear terms, no surprises</h2></div>
+      <div class="pol stagger">
+        <div class="panel reveal"><b data-i18n="p1.t">30-day free trial</b><p data-i18n="p1.d">Install and use every feature free for 30 days, with no account needed.</p></div>
+        <div class="panel reveal"><b data-i18n="p2.t">Lifetime license</b><p data-i18n="p2.d">To keep using VSM after the trial, get a Lifetime license: open "Have a Lifetime activation code?" in the program, send us the Verify Code shown, and we send back your Activation Key. The key works on your computer only.</p></div>
+        <div class="panel reveal"><b data-i18n="p3.t">14-day cancellation</b><p data-i18n="p3.d">You can cancel within 14 days of activation from Settings. Cancelling removes your data and the program from the computer.</p></div>
+        <div class="panel reveal"><b data-i18n="p4.t">Your data</b><p data-i18n="p4.d">Your data is stored encrypted on your own computer. Use Backup in Settings to keep a copy.</p></div>
+      </div>
+      <p class="note reveal" data-i18n="vsm.note">VSM is an early release. Please back up your data regularly and send us your feedback.</p>
     </div>
   </section>
 </main>
 
-<main id="vsm" hidden>
-  <section class="hero wrap slim">
-    <div class="hero-text">
-      <a class="back" href="#/" data-i18n="back">Back</a>
-      <h1 class="vsm-h"><img src="img/vsm-logo.png" alt="VSM"><span>Verse Sales Manager</span></h1>
-      <p class="tag" data-i18n="vsm.tag">A complete sales and accounting system for shops and retail businesses.</p>
-      <p class="sub" data-i18n="vsm.sub">Desktop program for Windows. Works offline. Your data stays on your computer.</p>
-      <a class="btn" id="dl" href="#/download" data-i18n="vsm.dl">Download VSM</a>
-      <p class="req" data-i18n="vsm.req">Needs Windows 10 64-bit or higher</p>
-    </div>
-  </section>
-
-  <section class="wrap">
-    <h2 class="sec" data-i18n="vsm.shots">Screenshots</h2>
-    <div class="shots">
-      <figure><img src="img/dashboard.png" alt=""><figcaption data-i18n="s.dash">Dashboard: today's invoices, total and stock alerts at a glance.</figcaption></figure>
-      <figure><img src="img/sales.png" alt=""><figcaption data-i18n="s.sales">New sales invoice: scan a barcode or search, then pay cash or credit.</figcaption></figure>
-      <figure><img src="img/stock.png" alt=""><figcaption data-i18n="s.stock">Inventory: balances with out-of-stock and low-stock badges.</figcaption></figure>
-      <figure><img src="img/invoices.png" alt=""><figcaption data-i18n="s.inv">Invoices: search past invoices and record returns.</figcaption></figure>
-      <figure><img src="img/products.png" alt=""><figcaption data-i18n="s.prod">Items: your product list with prices, tax and stock balance.</figcaption></figure>
-      <figure><img src="img/settings.png" alt=""><figcaption data-i18n="s.set">Invoice settings: add your company details and logo, choose a template and a color, and preview the printed invoice.</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="wrap">
-    <h2 class="sec" data-i18n="vsm.what">What it does</h2>
-    <div class="panel"><p data-i18n="vsm.desc">VSM helps a shop run its day: sell fast with barcode scanning, print professional invoices on A4 or thermal paper, follow customer accounts, manage stock with low-stock alerts, record cash in and out, and read profit and cash reports. Arabic and English, light and dark.</p><p data-i18n="vsm.ed">VSM currently comes in three editions: Shop (retail), Workspace and Restaurant. More editions are coming soon.</p></div>
-  </section>
-
-  <section class="wrap">
-    <h2 class="sec" data-i18n="vsm.how">How it works</h2>
-    <ol class="steps">
-      <li><b data-i18n="h1.t">Install</b><span data-i18n="h1.d">Download and run the installer on Windows. No internet is needed to use it.</span></li>
-      <li><b data-i18n="h2.t">Set up</b><span data-i18n="h2.d">Enter your company details, add your items, and choose your invoice template and colors.</span></li>
-      <li><b data-i18n="h3.t">Sell</b><span data-i18n="h3.d">Scan, sell, print the invoice. Stock, customers and cash update automatically.</span></li>
-      <li><b data-i18n="h4.t">Back up</b><span data-i18n="h4.d">Save a backup file from Settings and restore it any time.</span></li>
-    </ol>
-  </section>
-
-  <section class="wrap" id="policies">
-    <h2 class="sec" data-i18n="vsm.pol">Free trial, purchase and policies</h2>
-    <div class="pol">
-      <div class="panel"><b data-i18n="p1.t">30-day free trial</b><p data-i18n="p1.d">Install and use every feature free for 30 days, with no account needed.</p></div>
-      <div class="panel"><b data-i18n="p2.t">Lifetime license</b><p data-i18n="p2.d">To keep using VSM after the trial, get a Lifetime license: open "Have a Lifetime activation code?" in the program, send us the Verify Code shown, and we send back your Activation Key. The key works on your computer only.</p></div>
-      <div class="panel"><b data-i18n="p3.t">14-day cancellation</b><p data-i18n="p3.d">You can cancel within 14 days of activation from Settings. Cancelling removes your data and the program from the computer.</p></div>
-      <div class="panel"><b data-i18n="p4.t">Your data</b><p data-i18n="p4.d">Your data is stored encrypted on your own computer. Use Backup in Settings to keep a copy.</p></div>
-    </div>
-    <p class="note" data-i18n="vsm.note">VSM is an early release. Please back up your data regularly and send us your feedback.</p>
-  </section>
-</main>
-
-<main id="download" hidden>
+<main id="download" class="page" hidden>
   <section class="wrap dl-wrap">
-    <a class="back" href="#/vsm" data-i18n="back">Back</a>
-    <h1 class="dl-h" data-i18n="dl.title">Download VSM V1.1</h1>
-    <p class="sub" data-i18n="dl.sub">Free 30-day trial version for Windows 10 or later.</p>
-    <a class="btn" id="dlbtn" href="https://github.com/versecorporation/vsm-downloads/releases/download/v1.1.0/VSM-Setup-1.1.0.exe" download data-i18n="dl.btn">Download VSM V1.1 (30-day free trial)</a>
-    <div class="win" role="dialog" aria-label="VSM">
+    <a class="back reveal" href="#/vsm" data-i18n="back">Back</a>
+    <h1 class="dl-h reveal" data-i18n="dl.title">Download VSM V1.1</h1>
+    <p class="sub reveal" data-i18n="dl.sub">Free 30-day trial version for Windows 10 or later.</p>
+    <div class="cta-row reveal"><a class="btn" id="dlbtn" href="https://github.com/versecorporation/vsm-downloads/releases/download/v1.1.0/VSM-Setup-1.1.0.exe" download data-i18n="dl.btn">Download VSM V1.1 (30-day free trial)</a></div>
+    <div class="win reveal" role="dialog" aria-label="VSM">
       <div class="win-bar"><img src="img/verse-icon.png" alt=""><span>VSM</span><i>&times;</i></div>
       <div class="win-body">
         <div class="win-ic">i</div>
@@ -154,15 +318,67 @@
       </div>
       <div class="win-foot"><a class="wbtn" href="#/contact" data-i18n="win.ok">Contact us</a></div>
     </div>
-    <p class="note" data-i18n="dl.note">Version V1.1. Windows 10 or later only.</p>
+    <p class="note reveal" data-i18n="dl.note">Version V1.1. Windows 10 or later only.</p>
+  </section>
+</main>
+
+<main id="about" class="page" hidden>
+  <section class="page-head wrap">
+    <span class="kicker reveal">Verse Corporation</span>
+    <h1 class="reveal" data-i18n="about.title">About us</h1>
+    <p class="sub reveal" data-i18n="about.text">Verse Corporation is a software company that builds practical tools for business, including Verse Sales Manager (VSM) for managing sales, invoices, customers, inventory and cash simply and accurately.</p>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <div class="values stagger">
+        <div class="panel reveal"><b data-i18n="ab1.t">Offline by design</b><p data-i18n="ab1.d">VSM runs fully without an internet connection. Your data stays on your computer.</p></div>
+        <div class="panel reveal"><b data-i18n="ab2.t">Arabic and English</b><p data-i18n="ab2.d">A full Arabic interface, light and dark modes, on the same program.</p></div>
+        <div class="panel reveal"><b data-i18n="ab3.t">Direct support</b><p data-i18n="ab3.d">Support by email and WhatsApp, from the people who build it.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="contact" class="page" hidden>
+  <section class="page-head wrap">
+    <span class="kicker reveal" data-i18n="nav.contact">Contact</span>
+    <h1 class="reveal" data-i18n="contact.title">Contact</h1>
+    <p class="sub reveal" data-i18n="contact.text">For questions, support or to get your Activation Key, write to us.</p>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <div class="contact-grid stagger">
+        <a class="ccard reveal" href="mailto:versecorporation11@gmail.com">
+          <i class="cic">@</i><b data-i18n="contact.emailt">Email</b><span>versecorporation11@gmail.com</span>
+        </a>
+        <a class="ccard reveal" href="https://wa.me/message/4TUPIL22CHEXF1" target="_blank" rel="noopener">
+          <i class="cic">wa</i><b data-i18n="contact.wat">WhatsApp</b><span data-i18n="contact.wad">Message us directly</span>
+        </a>
+        <a class="ccard reveal" href="https://www.facebook.com/VerseCorporation" target="_blank" rel="noopener">
+          <i class="cic">f</i><b data-i18n="contact.fbt">Facebook</b><span>VerseCorporation</span>
+        </a>
+      </div>
+      <div class="panel hint reveal">
+        <b data-i18n="hint.t">Activation keys</b>
+        <p data-i18n="hint.d">Open "Have a Lifetime activation code?" in VSM, send us the Verify Code it shows, and we send back your Activation Key.</p>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <img src="img/verse-logo.png" alt="Verse Corporation" class="foot-logo">
+    <div class="foot-brand">
+      <img src="img/verse-logo.png" alt="Verse Corporation" class="foot-logo">
+      <span class="foot-tag" data-i18n="foot.tag">Practical software for real businesses.</span>
+    </div>
+    <nav class="foot-links">
+      <a href="#/products" data-i18n="nav.products">Products</a>
+      <a href="#/vsm" data-i18n="nav.vsm">Verse Sales Manager</a>
+      <a href="#/about" data-i18n="nav.about">About</a>
+      <a href="#/contact" data-i18n="nav.contact">Contact</a>
+    </nav>
     <span class="copy" data-i18n="foot.copy">Verse Corporation &copy; 2026. All rights reserved.</span>
-    <a href="#/contact" data-i18n="nav.contact">Contact</a>
   </div>
 </footer>
 <script src="app.js"></script>
